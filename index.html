@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIT — Club Informatique & Télécom</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Effects -->
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav>
+    <div class="logo-group">
+      <div class="logo">
+        <span>C<em>I</em>T</span>
+        <img src="images/logo.png" alt="CIT Logo">
+      </div>
+      <div class="divider-v"></div>
+      <div class="school-logo">
+        <img src="images/school_logo.png" alt="INPT Logo">
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#domains">Domains</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+    <a href="forulaire/index.html" class="nav-join">[ Join Us ]</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <canvas id="particles"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Club Informatique &amp; Télécom</div>
+
+      <h1 class="hero-h1">
+        <span class="h1-white">CIT THE</span>
+        <span class="h1-cyan">MOON.</span>
+      </h1>
+
+      <p class="hero-sub">
+        A student-run community built for <strong>self-learning in tech</strong>.
+        Cybersecurity · Data · DevOps · Algorithms · Web.
+        No gatekeeping — just people who love to build.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#domains" class="btn btn-solid">Explore Domains</a>
+        <a href="forulaire/index.html" class="btn btn-ghost">Join CIT</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      scroll
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       STATS BAR
+  ═══════════════════════════════════════ -->
+  <div class="stats">
+    <div class="stat-item">
+      <span class="stat-n" id="s1">0</span>
+      <span class="stat-l">Active Members</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-n" id="s2">0</span>
+      <span class="stat-l">Specializations</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-n" id="s3">0</span>
+      <span class="stat-l">Workshops / Year</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-n">&#8734;</span>
+      <span class="stat-l">Knowledge Shared</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <div class="section-wrap" id="about">
+    <div class="about-grid reveal">
+
+      <!-- Text side -->
+      <div class="about-text">
+        <div class="sec-label">// Our Mission</div>
+        <h2 class="sec-title">We Learn.<br>We Build.<br>We <span class="c">Grow.</span></h2>
+        <p class="sec-desc">
+          CIT is a peer-to-peer learning club where students guide students.
+          Whether you're just starting out or already deep in your field, you'll find
+          workshops, study groups, and passionate teammates here.
+        </p>
+
+        <div class="about-features">
+          <div class="feat">
+            <div class="feat-icon">&#x1F9ED;</div>
+            <div class="feat-text">
+              <strong>Structured Learning Paths</strong>
+              <span>Curated roadmaps for each domain — from zero to confident.</span>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-icon">&#x1F91D;</div>
+            <div class="feat-text">
+              <strong>Peer-to-Peer Mentorship</strong>
+              <span>Senior members guide juniors. Everyone teaches, everyone learns.</span>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-icon">&#x1F3C6;</div>
+            <div class="feat-text">
+              <strong>Real Projects &amp; Competitions</strong>
+              <span>CTFs, hackathons, open-source contributions, and demo days.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Terminal side -->
+      <div class="terminal">
+        <div class="term-bar">
+          <div class="dot" style="background:#ff2d55"></div>
+          <div class="dot" style="background:#f59e0b"></div>
+          <div class="dot" style="background:#10b981"></div>
+          <span class="term-title">cit_shell v1.0</span>
+        </div>
+        <div class="term-body">
+          <div><span class="t">$</span> <span class="tc">whoami</span></div>
+          <div><span class="tw">&#x2192; CIT &mdash; Club Informatique &amp; Télécom</span></div>
+          <br>
+          <div><span class="t">$</span> <span class="tc">cat</span> <span class="ty">./mission.txt</span></div>
+          <div><span class="tw">"Empower students to master technology</span></div>
+          <div><span class="tw">&nbsp;through community &amp; self-learning."</span></div>
+          <br>
+          <div><span class="t">$</span> <span class="tc">ls</span> <span class="ty">./domains/</span></div>
+          <div><span class="tg">cybersecurity/&nbsp;&nbsp;data/&nbsp;&nbsp;devops/</span></div>
+          <div><span class="tg">algorithms/&nbsp;&nbsp;web/</span></div>
+          <br>
+          <div><span class="t">$</span> <span class="tc">./join</span> <span class="ty">--club CIT</span></div>
+          <div><span class="tg">&#x2713; Welcome aboard. Let's build.</span></div>
+          <br>
+          <div><span class="t">$</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       DOMAINS
+  ═══════════════════════════════════════ -->
+  <div class="section-wrap" id="domains">
+    <div class="reveal">
+      <div class="sec-label">// What We Learn</div>
+      <h2 class="sec-title">Our <span class="c">Domains</span></h2>
+      <p class="sec-desc">Five pillars of modern tech. Pick your path — or explore them all.</p>
+    </div>
+
+    <div class="domains-grid reveal">
+
+      <div class="domain-card" style="--c:#ff2d55">
+        <span class="d-icon">&#x1F6E1;&#xFE0F;</span>
+        <div class="d-name">Cybersecurity</div>
+        <div class="d-desc">Ethical hacking, CTF competitions, network defense, reverse engineering, and security
+          fundamentals. Protect systems, think like an attacker.</div>
+        <div class="d-tags">
+          <span class="d-tag">CTF</span>
+          <span class="d-tag">Pentesting</span>
+          <span class="d-tag">Networking</span>
+        </div>
+      </div>
+
+      <div class="domain-card" style="--c:#7c3aed">
+        <span class="d-icon">&#x1F4CA;</span>
+        <div class="d-name">Data Science</div>
+        <div class="d-desc">Machine learning, data analysis, visualization, Python, and AI fundamentals. Turn raw data
+          into decisions and predictions.</div>
+        <div class="d-tags">
+          <span class="d-tag">Python</span>
+          <span class="d-tag">ML / AI</span>
+          <span class="d-tag">Analytics</span>
+        </div>
+      </div>
+
+      <div class="domain-card" style="--c:#00f5ff">
+        <span class="d-icon">&#x2699;&#xFE0F;</span>
+        <div class="d-name">DevOps</div>
+        <div class="d-desc">CI/CD pipelines, Docker, Kubernetes, cloud infrastructure, and automation. Build, ship, and
+          scale software the modern way.</div>
+        <div class="d-tags">
+          <span class="d-tag">Docker</span>
+          <span class="d-tag">CI/CD</span>
+          <span class="d-tag">Cloud</span>
+        </div>
+      </div>
+
+      <div class="domain-card" style="--c:#10b981">
+        <span class="d-icon">&#x1F9E0;</span>
+        <div class="d-name">Algorithms</div>
+        <div class="d-desc">Data structures, competitive programming, problem solving, and mathematical thinking. Train
+          your mind to crack any problem.</div>
+        <div class="d-tags">
+          <span class="d-tag">Competitive</span>
+          <span class="d-tag">DSA</span>
+          <span class="d-tag">Math</span>
+        </div>
+      </div>
+
+      <div class="domain-card" style="--c:#f59e0b">
+        <span class="d-icon">&#x1F310;</span>
+        <div class="d-name">Web Development</div>
+        <div class="d-desc">Frontend, backend, full-stack. Modern frameworks, REST APIs, databases, and deployment.
+          Build things people actually use.</div>
+        <div class="d-tags">
+          <span class="d-tag">Frontend</span>
+          <span class="d-tag">Backend</span>
+          <span class="d-tag">Full-Stack</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       EVENTS
+  ═══════════════════════════════════════ -->
+  <div class="section-wrap" id="events">
+    <div class="reveal">
+      <div class="sec-label">// Upcoming Events</div>
+      <h2 class="sec-title">What's <span class="c">Next</span></h2>
+      <p class="sec-desc">Workshops, CTFs, hackathons, and study sessions. Always something happening.</p>
+    </div>
+
+    <div class="events-list reveal">
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">12</span><span class="ev-mon">Mar</span></div>
+        <div>
+          <div class="ev-name">Intro to Ethical Hacking</div>
+          <div class="ev-meta">Workshop &middot; Salle Info B3 &middot; 14h00 &ndash; 17h00</div>
+        </div>
+        <span class="badge b-open">Open</span>
+      </div>
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">19</span><span class="ev-mon">Mar</span></div>
+        <div>
+          <div class="ev-name">CIT CTF Challenge #3</div>
+          <div class="ev-meta">Competition &middot; Online &middot; All Day</div>
+        </div>
+        <span class="badge b-open">Open</span>
+      </div>
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">26</span><span class="ev-mon">Mar</span></div>
+        <div>
+          <div class="ev-name">Docker &amp; Kubernetes Bootcamp</div>
+          <div class="ev-meta">Workshop &middot; Lab DevOps &middot; 10h00 &ndash; 16h00</div>
+        </div>
+        <span class="badge b-soon">Soon</span>
+      </div>
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">05</span><span class="ev-mon">Apr</span></div>
+        <div>
+          <div class="ev-name">Spring Hackathon &mdash; 48h Edition</div>
+          <div class="ev-meta">Hackathon &middot; Campus &middot; 48 hours</div>
+        </div>
+        <span class="badge b-soon">Soon</span>
+      </div>
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">14</span><span class="ev-mon">Apr</span></div>
+        <div>
+          <div class="ev-name">ML Study Session &mdash; Neural Networks</div>
+          <div class="ev-meta">Study Group &middot; Bibliothèque &middot; 16h00</div>
+        </div>
+        <span class="badge b-open">Open</span>
+      </div>
+
+      <div class="ev">
+        <div class="ev-date"><span class="ev-day">22</span><span class="ev-mon">Apr</span></div>
+        <div>
+          <div class="ev-name">Algo Masterclass &mdash; Dynamic Programming</div>
+          <div class="ev-meta">Workshop &middot; Amphi A &middot; 10h00</div>
+        </div>
+        <span class="badge b-soon">Soon</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       TEAM
+  ═══════════════════════════════════════ -->
+  <div class="section-wrap" id="team">
+    <div class="reveal">
+      <div class="sec-label">// The People</div>
+      <h2 class="sec-title">Meet the <span class="c">Team</span></h2>
+      <p class="sec-desc">Students running things — your go-to people for learning, projects, and good vibes.</p>
+    </div>
+
+    <div class="team-grid reveal">
+
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/president.png" alt="Ilyass Aamoum">
+        </div>
+        <div class="m-name">Ilyass Aamoum</div>
+        <div class="m-role">President</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/vice_president.png" alt="Sihami Imane">
+        </div>
+        <div class="m-name">Sihami Imane</div>
+        <div class="m-role">Vice President</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/cyber_lead.png" alt="Anaddam Mohamed">
+        </div>
+        <div class="m-name">Anaddam Mohamed</div>
+        <div class="m-role">Cybersecurity Lead</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/data_lead.png" alt="Ait Abdlouahab Mehdi">
+        </div>
+        <div class="m-name">Ait Abdlouahab Mehdi</div>
+        <div class="m-role">Data Lead</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/devops_lead.png" alt="El mouden abdlghafour">
+        </div>
+        <div class="m-name">El mouden abdlghafour</div>
+        <div class="m-role">DevOps Lead</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/algo_lead.png" alt="Anass fajoui">
+        </div>
+        <div class="m-name">Anass Fajoui</div>
+        <div class="m-role">Algo Lead</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/web_lead.png" alt="Lamssaf Yassine">
+        </div>
+        <div class="m-name">Lamssaf Yassine</div>
+        <div class="m-role">Web Lead</div>
+      </div>
+      <div class="member">
+        <div class="m-avatar">
+          <img src="images/comm_lead.png" alt="Mouad Bara">
+        </div>
+        <div class="m-name">Mouad Bara</div>
+        <div class="m-role">Communication Lead</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════
+       JOIN
+  ═══════════════════════════════════════ -->
+  <div class="join-section" id="join">
+    <div class="join-glow"></div>
+
+    <div class="join-box reveal">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+
+      <div class="sec-label" style="text-align:center; margin-bottom:1rem;">// Ready to start?</div>
+      <h2 class="join-title">Join <span class="c">CIT</span> Today</h2>
+      <p class="join-desc">
+        Open to all students. No experience required — just curiosity and the drive to learn.
+        Come to any event, or reach out directly.
+      </p>
+
+      <div class="join-steps">
+        <div class="step"><span class="step-n">01</span><span class="step-l">Show Up</span></div>
+        <div class="step"><span class="step-n">02</span><span class="step-l">Pick a Domain</span></div>
+        <div class="step"><span class="step-n">03</span><span class="step-l">Start Building</span></div>
+      </div>
+
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="#events" class="btn btn-solid">See Events</a>
+        <a href="mailto:cit@school.ma" class="btn btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="f-logo">C<em>I</em>T</div>
+    <div class="f-socials">
+      <a href="https://www.facebook.com/CIT.INPT/?locale=ar_AR" target="_blank" aria-label="Facebook"><i
+          data-lucide="facebook"></i></a>
+      <a href="https://ma.linkedin.com/company/cit-inpt" target="_blank" aria-label="LinkedIn"><i
+          data-lucide="linkedin"></i></a>
+      <a href="https://www.instagram.com/cit.inpt/" target="_blank" aria-label="Instagram"><i
+          data-lucide="instagram"></i></a>
+    </div>
+    <span class="f-copy">&copy; 2025 CIT &mdash; Club Informatique &amp; Télécom</span>
+    <ul class="f-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#domains">Domains</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#join">Join</a></li>
+    </ul>
+  </footer>
+
+  <!-- JavaScript — loaded at end of body -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
